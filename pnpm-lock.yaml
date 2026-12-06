@@ -205,8 +205,8 @@ importers:
         specifier: ^0.35.6
         version: 0.35.6(@types/node@26.6.11)
       starlight-theme-rose-pine:
-        specifier: ^0.2.0
-        version: 0.2.0(@astrojs/starlight@0.41.11(astro@7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))
+        specifier: ^0.3.1
+        version: 0.3.1(@astrojs/starlight@0.41.11(astro@7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))
       wrangler:
         specifier: ^4.171.0
         version: 4.171.0(@types/node@26.6.11)
@@ -2618,11 +2618,11 @@ packages:
   space-separated-tokens@2.0.2:
     resolution: {integrity: sha512-PEGlAwrG8yXGXRjW32fGbg66JAlOAwbObuqVoJpv/mRgoWDQfgH1wDPvtzWyUSNAXBGSk8h755YDbbcEy3SH2Q==}
 
-  starlight-theme-rose-pine@0.2.0:
-    resolution: {integrity: sha512-aA9haHUEdtpIQpS0GTEDOEgbSpKLOqTvQkI+42tjQNaTwFf1lFc9bR/CjQNKdIi4XxBCQDk7AEvfGSkUWSHghw==}
+  starlight-theme-rose-pine@0.3.1:
+    resolution: {integrity: sha512-XtXhAmqNfnhHMJwErhWIpGXJyrrxfwKewPq5BGBGIL5MjLaubWZbe/yg/glRGlnV3lcvgZ+lIu6pHOuMeN9lxQ==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
-      '@astrojs/starlight': '>=0.38'
+      '@astrojs/starlight': '>=0.42.0'
 
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
@@ -6014,7 +6014,7 @@ snapshots:
 
   space-separated-tokens@2.0.2: {}
 
-  starlight-theme-rose-pine@0.2.0(@astrojs/starlight@0.41.11(astro@7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)):
+  starlight-theme-rose-pine@0.3.1(@astrojs/starlight@0.41.11(astro@7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)):
     dependencies:
       '@astrojs/starlight': 0.41.11(astro@7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
 
