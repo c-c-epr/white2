@@ -6,7 +6,7 @@
     "../astro.config.mjs",
     "../package.json",
     "../tsconfig.json",
-    "./worker-configuration.d.ts"
+    "./.cloudflare/types/index.d.ts"
   ],
   "exclude": ["dist", "astro.config.ts"],
   "compilerOptions": {
