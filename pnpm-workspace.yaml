@@ -3,6 +3,11 @@ allowBuilds:
   sharp: true
   workerd: true
 minimumReleaseAge: 1440
+minimumReleaseAgeExcludePrune: true
+trustPolicy: no-downgrade
+blockExoticSubdeps: true
+minimumReleaseAgeExclude: []
+trustPolicyExclude: []
 overrides:
   postcss-selector-parser@<7.1.6: ^7.1.6
   satteri: 0.10.5
